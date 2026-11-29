@@ -188,6 +188,7 @@ html[dir="rtl"] .trace{transform:scaleX(-1)}
 	.site-nav a{padding:12px 0;border-block-end:1px solid var(--line);font-size:17px}
 	.hero__in{grid-template-columns:minmax(0,1fr);gap:28px;padding-block-start:36px}
 	.hero__text{padding-block-end:0}
+	.hero__title,html[lang^="ar"] .hero__title{max-width:none}
 	.hero__portrait{justify-self:stretch;max-width:none}
 	.hero__portrait img{aspect-ratio:auto;height:340px;object-position:50% 18%}
 	.trace{height:110px;inset-block-end:18px}

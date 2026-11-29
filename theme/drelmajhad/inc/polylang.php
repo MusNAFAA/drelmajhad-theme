@@ -44,7 +44,7 @@ add_action( 'rest_api_init', function () {
 				}
 				pll_save_post_translations( $tr );
 			},
-			'schema'          => array( 'context' => array( 'view', 'edit' ) ),
+			'schema'          => array( 'type' => array( 'integer', 'object' ), 'context' => array( 'view', 'edit' ) ),
 		) );
 	}
 } );

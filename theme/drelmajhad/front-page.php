@@ -12,7 +12,7 @@ $elm_today  = (int) current_datetime()->format( 'N' );
 <section class="hero paper">
 	<div class="wrap hero__in">
 		<div class="hero__text">
-			<p class="status<?php echo $elm_status['open'] ? ' status--open' : ''; ?>"><span class="status__dot" aria-hidden="true"></span><?php echo $elm_status['text']; // phpcs:ignore -- échappé dans elm_open_status ?></p>
+			<p class="status<?php echo $elm_status['open'] ? ' status--open' : ''; ?>"><span class="status__dot" aria-hidden="true"></span><span><?php echo $elm_status['text']; // phpcs:ignore -- échappé dans elm_open_status ?></span></p>
 			<h1 class="hero__title"><?php te( 'hero_title' ); ?></h1>
 			<p class="hero__lead"><?php te( 'hero_lead' ); ?></p>
 			<div class="hero__actions">
