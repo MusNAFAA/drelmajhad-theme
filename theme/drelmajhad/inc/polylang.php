@@ -48,3 +48,46 @@ add_action( 'rest_api_init', function () {
 		) );
 	}
 } );
+
+/** Lien vers l'autre langue pour la page courante (repli sur l'accueil). */
+function elm_switch_lang() {
+	$target = 'ar' === elm_lang() ? 'fr' : 'ar';
+	$url    = '';
+	if ( function_exists( 'pll_the_languages' ) ) {
+		$langs = pll_the_languages( array( 'raw' => 1, 'hide_if_no_translation' => 0 ) );
+		if ( isset( $langs[ $target ] ) ) {
+			$url = ! empty( $langs[ $target ]['no_translation'] ) && function_exists( 'pll_home_url' ) ? pll_home_url( $target ) : $langs[ $target ]['url'];
+		}
+	}
+	if ( ! $url ) {
+		$url = 'ar' === $target ? home_url( '/ar/' ) : home_url( '/' );
+	}
+	return array(
+		'url'   => $url,
+		'label' => 'ar' === $target ? 'العربية' : 'Français',
+		'short' => 'ar' === $target ? 'العربية' : 'FR',
+		'lang'  => $target,
+	);
+}
+
+/** Traduction d'une page (par chemin) dans la langue courante, si publiée. */
+function elm_page_by_path( $path ) {
+	$p = get_page_by_path( $path );
+	if ( $p && function_exists( 'pll_get_post' ) ) {
+		$tr = pll_get_post( $p->ID );
+		$p  = $tr ? get_post( $tr ) : $p;
+	}
+	return ( $p && 'publish' === $p->post_status ) ? $p : null;
+}
+
+/** URL de la politique de confidentialité dans la langue courante, si publiée. */
+function elm_privacy_url() {
+	$id = (int) get_option( 'wp_page_for_privacy_policy' );
+	if ( ! $id ) {
+		return '';
+	}
+	if ( function_exists( 'pll_get_post' ) && pll_get_post( $id ) ) {
+		$id = pll_get_post( $id );
+	}
+	return 'publish' === get_post_status( $id ) ? get_permalink( $id ) : '';
+}
