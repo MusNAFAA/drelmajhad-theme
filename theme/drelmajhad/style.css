@@ -1,0 +1,15 @@
+/*
+Theme Name: Dr Amine El Majhad
+Theme URI: https://drelmajhad.com
+Author: ReWeb
+Description: Thème sur mesure FR/AR du cabinet de cardiologie et maladies vasculaires du Dr Amine El Majhad (Témara). Squelette technique — la direction graphique arrive avec la maquette validée.
+Version: 0.1.0
+Requires PHP: 8.3
+Text Domain: drelmajhad
+*/
+
+:root{--ink:#1d1d24;--paper:#fff;--red:#c8102e;--font:system-ui,-apple-system,"Segoe UI",Tahoma,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;font-family:var(--font);color:var(--ink);background:var(--paper);line-height:1.6}
+.elm-wip{min-height:100vh;display:grid;place-items:center;padding:2rem;text-align:center}
+.elm-wip strong{color:var(--red)}

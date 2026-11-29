@@ -1,0 +1,11 @@
+# Déploiement cPanel « Git Version Control » : Update from Remote, puis Deploy HEAD Commit.
+# Le dépôt est cloné dans ~/repositories/drelmajhad-theme.
+deployment:
+  tasks:
+    - export DOCROOT=/home/drelmajhad/public_html
+    - export THEME=$DOCROOT/wp-content/themes/drelmajhad
+    - export UPLOADS=$DOCROOT/wp-content/uploads
+    - /bin/mkdir -p $THEME $UPLOADS
+    - /bin/cp -R theme/drelmajhad/. $THEME/
+    - /bin/cp server/uploads.htaccess $UPLOADS/.htaccess
+    - /bin/cp server/root.htaccess $DOCROOT/.htaccess
