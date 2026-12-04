@@ -29,7 +29,7 @@ add_action( 'wp_head', function () {
 		'medicalSpecialty'          => 'Cardiovascular',
 		'description'               => 'Cardiologie et maladies vasculaires à Témara',
 		'url'                       => elm_home(),
-		'image'                     => ELM_URI . '/assets/img/dr-amine-el-majhad.webp',
+		'image'                     => ELM_URI . '/assets/img/dr-amine-el-majhad-portrait.webp',
 		'telephone'                 => '+' . elm_intl( elm_opt( 'elm_tel' ) ),
 		'address'                   => array(
 			'@type'           => 'PostalAddress',

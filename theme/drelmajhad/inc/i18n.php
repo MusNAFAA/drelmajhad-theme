@@ -59,6 +59,7 @@ function elm_strings() {
 		'alt_examen'     => array( "Salle d'examen avec échographe et table d'examen", 'قاعة الفحص بجهاز الصدى' ),
 		'alt_attente'    => array( "Salle d'attente aux canapés bleus", 'قاعة الانتظار' ),
 		'alt_examen2'    => array( "Salle d'examen, autre vue", 'قاعة الفحص' ),
+		'alt_dr_pro'     => array( 'Le Dr Amine El Majhad au Complexe Médical Al Wifak', 'الدكتور أمين المجهد بالمجمع الطبي الوفاق' ),
 		'alt_docteur'    => array( 'Le Dr Amine El Majhad devant la calligraphie du cabinet', 'الدكتور أمين المجهد أمام لوحة الخط بالعيادة' ),
 		'hadith_tr'      => array( "« Il y a dans le corps un morceau de chair : s'il est sain, tout le corps est sain ; s'il se corrompt, tout le corps se corrompt. C'est le cœur. »", '' ),
 		'hadith_src'     => array( 'Hadith rapporté par Al-Boukhari et Mouslim, calligraphié au mur du cabinet.', 'رواه البخاري ومسلم، مكتوب على جدار العيادة.' ),
@@ -107,7 +108,7 @@ function elm_exams() {
 			array( 'تخطيط القلب الكهربائي (ECG)', 'تسجيل النشاط الكهربائي للقلب في دقائق.' ),
 			array( 'الفحص بالصدى ودوبلر القلب', 'صور للقلب وصماماته بالموجات فوق الصوتية، دون ألم.' ),
 			array( 'دوبلر الأوعية الدموية', 'دراسة جريان الدم في الشرايين والأوردة.' ),
-			array( 'هولتر تخطيط القلب', 'جهاز صغير يسجل نبض القلب طيلة 24 ساعة في المنزل.' ),
+			array( 'هولتر تخطيط القلب', 'جهاز صغير يسجل نبض القلب طيلة 24 أو 48 أو 72 ساعة، في حياتكم اليومية.' ),
 			array( 'هولتر ضغط الدم', 'قياس آلي لضغط الدم على مدى 24 ساعة.' ),
 			array( 'اختبار الجهد', 'تخطيط القلب أثناء مجهود تدريجي تحت مراقبة الطبيب.' ),
 		)
@@ -115,7 +116,7 @@ function elm_exams() {
 			array( 'Électrocardiogramme (ECG)', "Enregistrement de l'activité électrique du cœur, en quelques minutes, allongé." ),
 			array( 'Échographie cardiaque-Doppler', 'Images du cœur, de ses cavités et de ses valves par ultrasons, sans douleur.' ),
 			array( 'Doppler vasculaire', 'Étude de la circulation du sang dans les artères et les veines.' ),
-			array( 'Holter ECG', 'Un petit boîtier enregistre le rythme du cœur pendant 24 heures, chez vous.' ),
+			array( 'Holter ECG', 'Un petit boîtier enregistre le rythme du cœur pendant 24, 48 ou 72 heures, dans votre vie de tous les jours.' ),
 			array( 'Holter tensionnel (MAPA)', 'Mesure automatique de la tension artérielle sur 24 heures, dans la vie de tous les jours.' ),
 			array( "Épreuve d'effort", "ECG enregistré pendant un effort progressif, sous la surveillance du médecin." ),
 		);
@@ -130,6 +131,8 @@ function elm_parcours() {
 			array( 'طبيب داخلي سابق', 'المركز الاستشفائي الجامعي غابرييل مونبيي، كليرمون فيران' ),
 			array( 'دبلوم الفحص بالصدى للقلب', 'كلية الطب، بوردو' ),
 			array( 'تكوين في ارتفاع ضغط الدم', 'جامعة هارفارد' ),
+			array( 'دبلوم جامعي مشترك في أمراض التنفس أثناء النوم', 'كلية الطب، فاس' ),
+			array( 'American Board Review', 'مايو كلينك، روتشستر (الولايات المتحدة)' ),
 		)
 		: array(
 			array( 'Doctorat en médecine et diplôme national de spécialité', 'Faculté de médecine, Rabat' ),
@@ -137,6 +140,8 @@ function elm_parcours() {
 			array( 'Ancien interne', 'CHU Gabriel-Montpied, Clermont-Ferrand' ),
 			array( "Diplôme d'échocardiographie", 'Faculté de médecine, Bordeaux' ),
 			array( 'Formation en hypertension artérielle', 'Université Harvard' ),
+			array( 'Diplôme interuniversitaire en pathologie respiratoire du sommeil', 'Faculté de médecine, Fès' ),
+			array( 'American Board Review', 'Mayo Clinic, Rochester (États-Unis)' ),
 		);
 }
 

@@ -22,7 +22,7 @@ $elm_today  = (int) current_datetime()->format( 'N' );
 			<p class="hero__note"><?php te( 'rdv_note' ); ?></p>
 		</div>
 		<figure class="hero__portrait">
-			<?php echo elm_asset_img( 'dr-amine-el-majhad.webp', 'portrait_alt', array( 'width' => 800, 'height' => 800, 'loading' => 'eager', 'fetchpriority' => 'high' ) ); // phpcs:ignore ?>
+			<?php echo elm_asset_img( 'dr-amine-el-majhad-portrait.webp', 'portrait_alt', array( 'width' => 693, 'height' => 866, 'loading' => 'eager', 'fetchpriority' => 'high' ) ); // phpcs:ignore ?>
 			<figcaption><strong><?php te( 'doctor' ); ?></strong><?php te( 'portrait_cap' ); ?></figcaption>
 		</figure>
 	</div>
@@ -72,7 +72,10 @@ $elm_today  = (int) current_datetime()->format( 'N' );
 
 <section id="parcours" class="section">
 	<div class="wrap split">
-		<h2 class="h2"><?php te( 'parcours_title' ); ?></h2>
+		<div class="parcours__head">
+			<h2 class="h2"><?php te( 'parcours_title' ); ?></h2>
+			<?php echo elm_asset_img( 'dr-amine-el-majhad-cabinet.webp', 'alt_dr_pro', array( 'class' => 'parcours__photo', 'width' => 766, 'height' => 958 ) ); // phpcs:ignore ?>
+		</div>
 		<dl class="parcours">
 			<?php foreach ( elm_parcours() as $elm_p ) : ?>
 				<div class="parcours__row"><dt><?php echo esc_html( $elm_p[0] ); ?></dt><dd><?php echo esc_html( $elm_p[1] ); ?></dd></div>
